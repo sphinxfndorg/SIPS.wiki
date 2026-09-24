@@ -3,7 +3,7 @@
 >
 > Status: Draft
 >
-> Supersedes: [[SIPS-0001](https://github.com/sphinx-core/sips/tree/main/.github/workflows/sips0001)](https://github.com/sphinx-core/sips/tree/main/.github/workflows/sips0001)
+> Supersedes: [SIPS-0001](https://github.com/sphinx-core/sips/tree/main/.github/workflows/sips0001)
 >
 > License: MIT
 
